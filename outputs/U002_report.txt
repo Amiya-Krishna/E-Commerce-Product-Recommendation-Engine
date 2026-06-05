@@ -1,0 +1,51 @@
+
+============================================================
+  RECOMMENDATION REPORT — Priya Verma (U002)
+============================================================
+  Generated: 2026-06-05 10:28:26
+
+============================================================
+  USER PROFILE
+============================================================
+  User ID:                            U002
+  Name:                               Priya Verma
+  Purchases:                          P024, P025, P011
+  Cart Items:                         P026, P027
+  Search History:                     fitness, gym, yoga, running
+
+============================================================
+  1. PERSONALISED RECOMMENDATIONS  (Blended Algorithm)
+============================================================
+  #1   [   6.42]  Boldfit Dumbbell 5kg pair                Sports             ₹    1299  ⭐4.3
+  #2   [   5.96]  Resistance Bands Set                     Sports             ₹     799  ⭐4.2
+  #3   [   2.89]  Nike Air Max 270                         Fashion            ₹   12995  ⭐4.3
+
+============================================================
+  2. SEARCH-BASED RECOMMENDATIONS
+============================================================
+  #1   [score=2.86]  Boldfit Dumbbell 5kg pair
+  #2   [score=1.86]  Nike Air Max 270
+  #3   [score=1.84]  Resistance Bands Set
+
+============================================================
+  3. COLLABORATIVE FILTERING  (Customers also bought)
+============================================================
+  Not enough data for collaborative filtering.
+
+============================================================
+  4. SIMILAR TO CART ITEMS  (Content-Based)
+============================================================
+
+  Because you added: Resistance Bands Set
+    → Decathlon Yoga Mat  (Jaccard=0.125)
+    → Whey Protein 1kg  (Jaccard=0.125)
+    → Boldfit Dumbbell 5kg pair  (Jaccard=0.125)
+
+  Because you added: Boldfit Dumbbell 5kg pair
+    → Whey Protein 1kg  (Jaccard=0.25)
+    → Resistance Bands Set  (Jaccard=0.125)
+    → Decathlon Yoga Mat  (Jaccard=0.1111)
+
+============================================================
+  END OF REPORT
+============================================================

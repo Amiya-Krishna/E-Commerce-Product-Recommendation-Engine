@@ -1,0 +1,15 @@
+============================================================
+  SIMILARITY REPORT — Clean Code by R.C. Martin
+  Tags: book, software, coding, clean-code, programming
+============================================================
+  DSAL by CLRS                              0.250  █████
+  Atomic Habits                             0.125  ██
+  The Psychology of Money                   0.125  ██
+  Harry Potter Box Set                      0.125  ██
+  Samsung Galaxy S24                        0.000  
+  Apple iPhone 15                           0.000  
+  Sony WH-1000XM5 Headphones                0.000  
+  Dell Inspiron 15 Laptop                   0.000  
+  Apple MacBook Air M2                      0.000  
+  JBL Charge 5 Speaker                      0.000  
+============================================================

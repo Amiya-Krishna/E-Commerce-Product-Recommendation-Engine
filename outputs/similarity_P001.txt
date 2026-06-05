@@ -1,0 +1,15 @@
+============================================================
+  SIMILARITY REPORT — Samsung Galaxy S24
+  Tags: smartphone, android, camera, 5g, samsung
+============================================================
+  Apple iPhone 15                           0.429  ████████
+  Sony WH-1000XM5 Headphones                0.000  
+  Dell Inspiron 15 Laptop                   0.000  
+  Apple MacBook Air M2                      0.000  
+  JBL Charge 5 Speaker                      0.000  
+  Logitech MX Master 3 Mouse                0.000  
+  Nike Air Max 270                          0.000  
+  Levi's 511 Slim Jeans                     0.000  
+  Zara Floral Dress                         0.000  
+  Adidas Ultraboost 22                      0.000  
+============================================================

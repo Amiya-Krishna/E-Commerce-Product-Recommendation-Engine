@@ -1,0 +1,15 @@
+============================================================
+  SIMILARITY REPORT — Nike Air Max 270
+  Tags: nike, men, sportswear, shoes, running
+============================================================
+  Adidas Ultraboost 22                      0.571  ███████████
+  Levi's 511 Slim Jeans                     0.111  ██
+  Ray-Ban Aviator Sunglasses                0.111  ██
+  Gillette Fusion Razor                     0.111  ██
+  Samsung Galaxy S24                        0.000  
+  Apple iPhone 15                           0.000  
+  Sony WH-1000XM5 Headphones                0.000  
+  Dell Inspiron 15 Laptop                   0.000  
+  Apple MacBook Air M2                      0.000  
+  JBL Charge 5 Speaker                      0.000  
+============================================================

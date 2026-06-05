@@ -1,0 +1,52 @@
+
+============================================================
+  RECOMMENDATION REPORT — Arjun Sharma (U001)
+============================================================
+  Generated: 2026-06-05 10:28:26
+
+============================================================
+  USER PROFILE
+============================================================
+  User ID:                            U001
+  Name:                               Arjun Sharma
+  Purchases:                          P001, P004, P021
+  Cart Items:                         P005, P007
+  Search History:                     laptop, coding, headphones, apple
+
+============================================================
+  1. PERSONALISED RECOMMENDATIONS  (Blended Algorithm)
+============================================================
+  #1   [   6.19]  Sony WH-1000XM5 Headphones               Electronics        ₹   29999  ⭐4.6
+  #2   [   5.63]  Apple iPhone 15                          Electronics        ₹   89999  ⭐4.7
+  #3   [   4.70]  JBL Charge 5 Speaker                     Electronics        ₹   14999  ⭐4.4
+  #4   [   3.58]  Apple MacBook Air M2                     Electronics        ₹  114900  ⭐4.8
+  #5   [   3.13]  Clean Code by R.C. Martin                Books              ₹    2199  ⭐4.7
+
+============================================================
+  2. SEARCH-BASED RECOMMENDATIONS
+============================================================
+  #1   [score=2.96]  Apple MacBook Air M2
+  #2   [score=1.94]  Apple iPhone 15
+  #3   [score=1.94]  Clean Code by R.C. Martin
+  #4   [score=1.92]  Sony WH-1000XM5 Headphones
+
+============================================================
+  3. COLLABORATIVE FILTERING  (Customers also bought)
+============================================================
+  Not enough data for collaborative filtering.
+
+============================================================
+  4. SIMILAR TO CART ITEMS  (Content-Based)
+============================================================
+
+  Because you added: Apple MacBook Air M2
+    → Dell Inspiron 15 Laptop  (Jaccard=0.375)
+    → Apple iPhone 15  (Jaccard=0.1)
+    → JBL Charge 5 Speaker  (Jaccard=0.1)
+
+  Because you added: Logitech MX Master 3 Mouse
+    → Sony WH-1000XM5 Headphones  (Jaccard=0.125)
+
+============================================================
+  END OF REPORT
+============================================================

@@ -1,0 +1,44 @@
+
+============================================================
+  RECOMMENDATION REPORT — Rahul Gupta (U003)
+============================================================
+  Generated: 2026-06-05 10:28:26
+
+============================================================
+  USER PROFILE
+============================================================
+  User ID:                            U003
+  Name:                               Rahul Gupta
+  Purchases:                          P019, P020, P022
+  Cart Items:                         P023
+  Search History:                     book, programming, self-help, productivity
+
+============================================================
+  1. PERSONALISED RECOMMENDATIONS  (Blended Algorithm)
+============================================================
+  #1   [   6.59]  DSAL by CLRS                             Books              ₹    2799  ⭐4.6
+  #2   [   3.24]  Harry Potter Box Set                     Books              ₹    2499  ⭐4.9
+
+============================================================
+  2. SEARCH-BASED RECOMMENDATIONS
+============================================================
+  #1   [score=2.92]  DSAL by CLRS
+  #2   [score=1.98]  Harry Potter Box Set
+
+============================================================
+  3. COLLABORATIVE FILTERING  (Customers also bought)
+============================================================
+  Not enough data for collaborative filtering.
+
+============================================================
+  4. SIMILAR TO CART ITEMS  (Content-Based)
+============================================================
+
+  Because you added: Harry Potter Box Set
+    → Atomic Habits  (Jaccard=0.1429)
+    → The Psychology of Money  (Jaccard=0.1429)
+    → DSAL by CLRS  (Jaccard=0.125)
+
+============================================================
+  END OF REPORT
+============================================================

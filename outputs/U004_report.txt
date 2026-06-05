@@ -1,0 +1,50 @@
+
+============================================================
+  RECOMMENDATION REPORT — Sneha Patel (U004)
+============================================================
+  Generated: 2026-06-05 10:28:26
+
+============================================================
+  USER PROFILE
+============================================================
+  User ID:                            U004
+  Name:                               Sneha Patel
+  Purchases:                          P008, P010, P013
+  Cart Items:                         P012
+  Search History:                     shoes, women, casual, skincare
+
+============================================================
+  1. PERSONALISED RECOMMENDATIONS  (Blended Algorithm)
+============================================================
+  #1   [   6.07]  Mamaearth Vitamin C Serum                Beauty             ₹     699  ⭐4.3
+  #2   [   5.91]  Adidas Ultraboost 22                     Fashion            ₹   16999  ⭐4.5
+  #3   [   5.73]  Levi's 511 Slim Jeans                    Fashion            ₹    3999  ⭐4.4
+  #4   [   5.56]  Lakme Eyeshadow Palette                  Beauty             ₹     599  ⭐4.1
+  #5   [   3.12]  H&M Oversized Hoodie                     Fashion            ₹    1999  ⭐4.0
+
+============================================================
+  2. SEARCH-BASED RECOMMENDATIONS
+============================================================
+  #1   [score=2.9]  Adidas Ultraboost 22
+  #2   [score=2.86]  Mamaearth Vitamin C Serum
+  #3   [score=2.8]  H&M Oversized Hoodie
+  #4   [score=1.88]  Levi's 511 Slim Jeans
+  #5   [score=1.82]  Lakme Eyeshadow Palette
+
+============================================================
+  3. COLLABORATIVE FILTERING  (Customers also bought)
+============================================================
+  Not enough data for collaborative filtering.
+
+============================================================
+  4. SIMILAR TO CART ITEMS  (Content-Based)
+============================================================
+
+  Because you added: H&M Oversized Hoodie
+    → Zara Floral Dress  (Jaccard=0.25)
+    → Mamaearth Vitamin C Serum  (Jaccard=0.1111)
+    → Lakme Eyeshadow Palette  (Jaccard=0.1111)
+
+============================================================
+  END OF REPORT
+============================================================

@@ -1,0 +1,4 @@
+# E-Commerce Product Recommendation Engine
+# Python 3.8+
+
+streamlit>=1.28.0

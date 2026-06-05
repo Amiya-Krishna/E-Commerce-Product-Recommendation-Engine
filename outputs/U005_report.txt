@@ -1,0 +1,48 @@
+
+============================================================
+  RECOMMENDATION REPORT — Deepak Nair (U005)
+============================================================
+  Generated: 2026-06-05 10:28:26
+
+============================================================
+  USER PROFILE
+============================================================
+  User ID:                            U005
+  Name:                               Deepak Nair
+  Purchases:                          P014, P018
+  Cart Items:                         P015, P017
+  Search History:                     kitchen, cooking, home
+
+============================================================
+  1. PERSONALISED RECOMMENDATIONS  (Blended Algorithm)
+============================================================
+  #1   [   5.96]  Prestige Iron                            Home & Kitchen     ₹    1899  ⭐4.2
+  #2   [   3.07]  Dyson V11 Vacuum                         Home & Kitchen     ₹   43999  ⭐4.6
+  #3   [   2.89]  Milton Water Bottle 1L                   Home & Kitchen     ₹     699  ⭐4.3
+
+============================================================
+  2. SEARCH-BASED RECOMMENDATIONS
+============================================================
+  #1   [score=1.92]  Dyson V11 Vacuum
+  #2   [score=1.86]  Milton Water Bottle 1L
+  #3   [score=1.84]  Prestige Iron
+
+============================================================
+  3. COLLABORATIVE FILTERING  (Customers also bought)
+============================================================
+  Not enough data for collaborative filtering.
+
+============================================================
+  4. SIMILAR TO CART ITEMS  (Content-Based)
+============================================================
+
+  Because you added: Dyson V11 Vacuum
+    → Prestige Iron  (Jaccard=0.125)
+
+  Because you added: Milton Water Bottle 1L
+    → Instant Pot Duo 7-in-1  (Jaccard=0.125)
+    → Philips Air Fryer  (Jaccard=0.1111)
+
+============================================================
+  END OF REPORT
+============================================================

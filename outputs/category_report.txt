@@ -1,0 +1,51 @@
+============================================================
+  CATEGORY-WISE TOP RATED PRODUCTS
+  Generated: 2026-06-05 10:28:26
+============================================================
+
+  📦 Beauty
+  -------------------------------------------------------
+  #1  ⭐4.4  Gillette Fusion Razor                    ₹     499
+  #2  ⭐4.3  Mamaearth Vitamin C Serum                ₹     699
+  #3  ⭐4.1  Lakme Eyeshadow Palette                  ₹     599
+
+  📦 Books
+  -------------------------------------------------------
+  #1  ⭐4.9  Harry Potter Box Set                     ₹    2499
+  #2  ⭐4.8  Atomic Habits                            ₹     999
+  #3  ⭐4.7  The Psychology of Money                  ₹     799
+  #4  ⭐4.7  Clean Code by R.C. Martin                ₹    2199
+  #5  ⭐4.6  DSAL by CLRS                             ₹    2799
+
+  📦 Electronics
+  -------------------------------------------------------
+  #1  ⭐4.8  Apple MacBook Air M2                     ₹  114900
+  #2  ⭐4.7  Apple iPhone 15                          ₹   89999
+  #3  ⭐4.6  Sony WH-1000XM5 Headphones               ₹   29999
+  #4  ⭐4.5  Samsung Galaxy S24                       ₹   79999
+  #5  ⭐4.5  Logitech MX Master 3 Mouse               ₹    7999
+
+  📦 Fashion
+  -------------------------------------------------------
+  #1  ⭐4.6  Ray-Ban Aviator Sunglasses               ₹    9500
+  #2  ⭐4.5  Adidas Ultraboost 22                     ₹   16999
+  #3  ⭐4.4  Levi's 511 Slim Jeans                    ₹    3999
+  #4  ⭐4.3  Nike Air Max 270                         ₹   12995
+  #5  ⭐4.1  Zara Floral Dress                        ₹    4995
+
+  📦 Home & Kitchen
+  -------------------------------------------------------
+  #1  ⭐4.7  Instant Pot Duo 7-in-1                   ₹    8999
+  #2  ⭐4.6  Dyson V11 Vacuum                         ₹   43999
+  #3  ⭐4.5  Philips Air Fryer                        ₹    7499
+  #4  ⭐4.3  Milton Water Bottle 1L                   ₹     699
+  #5  ⭐4.2  Prestige Iron                            ₹    1899
+
+  📦 Sports
+  -------------------------------------------------------
+  #1  ⭐4.4  Decathlon Yoga Mat                       ₹    1499
+  #2  ⭐4.3  Whey Protein 1kg                         ₹    1999
+  #3  ⭐4.3  Boldfit Dumbbell 5kg pair                ₹    1299
+  #4  ⭐4.2  Resistance Bands Set                     ₹     799
+
+============================================================

@@ -1,0 +1,15 @@
+============================================================
+  SIMILARITY REPORT — Decathlon Yoga Mat
+  Tags: exercise, decathlon, mat, fitness, yoga
+============================================================
+  Resistance Bands Set                      0.125  ██
+  Whey Protein 1kg                          0.111  ██
+  Boldfit Dumbbell 5kg pair                 0.111  ██
+  Samsung Galaxy S24                        0.000  
+  Apple iPhone 15                           0.000  
+  Sony WH-1000XM5 Headphones                0.000  
+  Dell Inspiron 15 Laptop                   0.000  
+  Apple MacBook Air M2                      0.000  
+  JBL Charge 5 Speaker                      0.000  
+  Logitech MX Master 3 Mouse                0.000  
+============================================================

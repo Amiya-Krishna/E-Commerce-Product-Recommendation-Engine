@@ -1,0 +1,15 @@
+============================================================
+  SIMILARITY REPORT — Zara Floral Dress
+  Tags: floral, dress, casual, women, zara
+============================================================
+  H&M Oversized Hoodie                      0.250  █████
+  Levi's 511 Slim Jeans                     0.111  ██
+  Ray-Ban Aviator Sunglasses                0.111  ██
+  Mamaearth Vitamin C Serum                 0.111  ██
+  Lakme Eyeshadow Palette                   0.111  ██
+  Adidas Ultraboost 22                      0.100  ██
+  Samsung Galaxy S24                        0.000  
+  Apple iPhone 15                           0.000  
+  Sony WH-1000XM5 Headphones                0.000  
+  Dell Inspiron 15 Laptop                   0.000  
+============================================================
